@@ -7,7 +7,7 @@ Information Security student at <Ho Chi Minh City University of Technology and E
 - Computer networks (VLAN, routing)
 
 ## 🛠️ Skills
-Python · Java · Git · Linux
+Python · Java · C++
 
 ## 📫 Contact
 Email: <tathu1027@gmail.com>
