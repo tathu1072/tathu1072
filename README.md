@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Tran Anh Thu 👋
 
-<!--
-**tathu1072/tathu1072** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Security student at <Ho Chi Minh City University of Technology and Engineering>.
 
-Here are some ideas to get you started:
+## 🔍 What I'm learning
+- Network security, Linux, Python, Java
+- Computer networks (VLAN, routing)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+Python · Java · Git · Linux
+
+## 📫 Contact
+Email: <tathu1027@gmail.com>
